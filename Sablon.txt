@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> MyS </title>
+<link rel = "stylesheet" href = "Sablon.css">
+</head>
+
+<body>
+<h1> MyS </h1>
+
+<img src = "Shirt2.jpg" class = "S2">
+<img src = "Shirt3.jpg" class = "S3">
+<img src = "Shirt1.jpg" class = "S1">
+
+<h2 class = "Item"> Lightblue Shirt </h2>
+<h2 class = "Price"> Php 300 </h2>
+<h3 class = "Size"> Select Size: </h3>
+
+<select>
+<option>--Choose Size--</option>
+<option> Small </option>
+<option> Medium </option>
+<option> Large (L)</option>
+<option> XL </option>
+<option> XXL </option>
+</select>
+
+<h3 class = "Quantity"> Quantity: </h3>
+<input type = "number" class = "Num" value = "1" min = "1">
+
+<button class = "ATC"> Add To Cart </button>
+<button class = "Buy"> Buy </button>
+
+<div class = "Tabs">
+<div class = "Description">
+<h3> Description </h3>
+<p> A crew neck cotton shirt. </p>
+<p> Composition: Cotton 100% </p>
+<p> Color: Lightblue </p>
+<p> Available Size: S, M, L, XL, XXL </p>
+</div>
+<div class = "Reviews">
+<h3> Reviews </h3>
+<h6> Mary: </h6>
+<p> Very, very good. </p>
+<h6> Yvonne: </h6>
+<p> Comfortable and easy to move in. </p>
+</div>
+</div>
+
+
+</body>
+ 
+</html>

@@ -1,0 +1,160 @@
+body {
+background-color: lightblue;
+}
+
+h1 {
+color: white;
+border: 7px double white;
+border-radius: 20px;
+margin-left: 40px;
+float: left;
+padding: 10px;
+}
+
+img.S1 {
+float: left;
+margin-left: 290px;
+height: 380px;
+width: 360px;
+position: relative;
+top: 110px;
+border-radius: 30px;
+border: 10px double white;
+}
+
+img.S2 {
+float: left;
+margin-left: 50px;
+border: 8px double white;
+border-radius: 30px;
+height: 150px;
+width: 180px;
+top: 145px;
+position: absolute;
+}
+
+img.S3 {
+float: left;
+margin-left: 20px;
+border: 8px double white;
+border-radius: 30px;
+height: 150px;
+width: 230px;
+top: 335px;
+position: absolute;
+}
+
+h2.Item {
+color: white;
+text-align: right;
+margin-right: 230px;
+position: relative;
+top: 130px;
+}
+
+h2.Price {
+color: gray;
+text-align: right;
+margin-right: 270px;
+position: relative;
+top: 130px;
+}
+
+h3.Size {
+color: white;
+float: right;
+margin-right: 265px;
+top: 150px;
+position: relative;
+}
+
+select {
+text-align: center;
+float: right;
+margin-right: 245px;
+position: relative;
+padding: 8px;
+border-radius: 20px;
+top: 140px;
+}
+
+h3.Quantity {
+color: white;
+text-align: center;
+float: right;
+margin-right: 270px;
+position: relative;
+top: 150px;
+}
+
+input.Num {
+text-align: center;
+margin-left: 45px;
+position: relative;
+padding: 10px;
+border-radius: 20px;
+top: 140px;
+}
+
+button.ATC {
+float: right;
+margin-right: 295px;
+position: relative;
+top: 155px;
+border-radius: 20px;
+padding: 10px;
+}
+
+button.Buy {
+float: right;
+margin-right: 235px;
+position: relative;
+border-radius: 20px;
+padding: 10px;
+top: 115px;
+}
+
+img.S1:hover {
+background-color: darkgray;
+}
+
+img.S2:hover {
+background-color: darkgray;
+}
+
+img.S3:hover {
+background-color: darkgray;
+}
+
+h1:hover {
+background-color: darkgray;
+}
+
+div.Tabs {
+float: right;
+margin-right: 120px;
+width: 80%;
+color: white;
+top: 130px;
+position: relative;
+}
+
+div.Description {
+color: white;
+width: 80%;
+padding: 10px;
+border: 5px double white;
+border-radius: 20px;
+font-weight: bold;
+}
+
+div.Reviews {
+color: white;
+width: 80%;
+padding: 10px;
+border: 5px double white;
+border-radius: 20px;
+font-weight: bold;
+position: relative;
+top: 20px;
+}
